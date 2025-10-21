@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s;
+}
+
+:root {
+    /* paleta do projeto */
+    --cor-de-fundo: #141414;
+    --cor-do-nome: #afafaf;
+    --cor-da-descricao: #60791b;
+    --cor-da-descricao-job: #7f7f7f;
+    --cor-container: #1f1f1f;
+    --cor-fundo-descricao: #333333;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    color: white;
+    font-family: Inter Tight, 'Times New Roman', Times, serif
+}
+
+.card {
+    /* detalhes e tamanhos */
+    width: 90%;
+    max-width: 400px;
+    border-radius: 10px;
+    background-color: var(--cor-container);
+
+    /* centralização */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.avatar-img {
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    position: relative;
+    width: 12vh;
+    border-radius: 50%;
+    margin: 25px;
+}
+
+.profile-info {
+    display: flex;
+    padding: 5px;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 10px;
+    color: var(--cor-do-nome);
+    /* FALTA AJUSTAR TAMANHO E FONTE AINDA PAE */
+}
+
+.location {
+    padding: 5px;
+    color: var(--cor-da-descricao);
+    /* FALTA AJUSTAR TAMANHO E FONTE AINDA PAE */
+}
+
+.bio {
+    justify-self: center;
+    color: var(--cor-da-descricao-job);
+    /* FALTA AJUSTAR TAMANHO E FONTE AINDA PAE */
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    padding: 1.5rem;
+    gap: 1rem;
+}
+
+.social-links a {
+    /* design da caixola */
+    width: 100%;
+    width: 300px;
+    max-width: 100%;
+    max-height: 100%;
+    box-sizing: border-box;
+    color: white;
+    background-color: var(--cor-fundo-descricao);
+
+    /* centralização dos textos */
+    height: 55px;
+    line-height: 55px;
+
+    /* ajuste da borda*/
+    border-radius: 20px;
+}
+
+a {
+    /* centralizacao do texto */
+    text-align: center;
+    justify-content: center;
+}
+
+a:hover {
+    background-color: #60791b;
+    transition: width 0.4s ease-in-out;
+}
